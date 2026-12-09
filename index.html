@@ -68,11 +68,15 @@
   .btn-ghost:hover{border-color:var(--ink);text-decoration:none}
   .hero-tags{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px}
   .tag{font-size:13px;color:var(--ink-2);background:var(--bg-soft);border:1px solid var(--line);padding:5px 14px;border-radius:999px}
-  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-  .stat{background:#fff;padding:28px 24px;text-align:center}
-  .stat b{display:block;font-size:34px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
-  .stat b em{font-style:normal;font-size:20px;color:var(--accent)}
-  .stat span{font-size:13px;color:var(--ink-3);margin-top:6px;display:block}
+  .hero-stats{display:grid;grid-template-columns:1fr}
+  .exp-card{position:relative;background:linear-gradient(135deg,#ffffff 0%,#f5f7ff 100%);border:1px solid var(--line);border-radius:var(--radius);padding:26px 30px;overflow:hidden}
+  .exp-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--accent),#7c3aed)}
+  .exp-card::after{content:"";position:absolute;right:-38px;top:-38px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.10),rgba(124,58,237,0) 70%)}
+  .exp-top{display:flex;align-items:baseline;gap:8px;position:relative;z-index:1}
+  .exp-num{font-size:56px;font-weight:800;line-height:1;letter-spacing:-.03em;background:linear-gradient(90deg,#2563eb,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .exp-unit{font-size:18px;font-weight:600;color:var(--ink-2)}
+  .exp-label{margin-top:10px;font-size:15px;font-weight:600;color:var(--ink);position:relative;z-index:1}
+  .exp-desc{margin-top:6px;font-size:12.5px;color:var(--ink-3);line-height:1.6;position:relative;z-index:1}
 
   /* ============ 关于 ============ */
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
@@ -256,7 +260,11 @@
       </div>
     </div>
     <div class="hero-stats">
-      <div class="stat" style="grid-column:1/-1"><b>6<em>年</em></b><span>产品经验</span></div>
+      <div class="exp-card">
+        <div class="exp-top"><span class="exp-num">6</span><span class="exp-unit">年</span></div>
+        <div class="exp-label">B 端产品经验</div>
+        <div class="exp-desc">深耕线索 · 贷后 · 新零售 · 车辆后市场</div>
+      </div>
     </div>
   </div>
 </header>
@@ -353,6 +361,8 @@
       <button class="filter-btn" data-filter="saas">B 端 SaaS</button>
       <button class="filter-btn" data-filter="data">数据产品</button>
       <button class="filter-btn" data-filter="overseas">出海系统</button>
+      <button class="filter-btn" data-filter="amc">资管核心系统</button>
+      <button class="filter-btn" data-filter="lead">线索平台</button>
     </div>
     <div class="works-grid" id="worksGrid">
 
@@ -419,9 +429,9 @@
     </div>
 
         <div class="achieve-sec">
-          <div class="achieve-group-title"><span class="ag-badge">资管核心系统</span><span class="ag-note">资产处置 · 催收作业 · 合规管控</span></div>
+          <div class="achieve-group-title" data-group="amc"><span class="ag-badge">资管核心系统</span><span class="ag-note">资产处置 · 催收作业 · 合规管控</span></div>
           <div class="achieve-grid">
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">01</span><h4>家访补约流程从 0→1 搭建</h4></div>
             <div class="ac-result">跨 3 个迭代打磨，串起「新增面谈地址—凭证审核—审批时效—费用结算」闭环，实现合规留痕与结算统一。</div>
             <div class="ac-lines">
@@ -431,7 +441,7 @@
             </div>
             <div class="ac-badges"><span>0→1 搭建</span><span>3 个迭代</span><span>审批闭环</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">02</span><h4>客诉管理模块从 0→1 搭建</h4></div>
             <div class="ac-result">0→1 搭建并完成二期，实现客诉订单全生命周期闭环管理。</div>
             <div class="ac-lines">
@@ -441,7 +451,7 @@
             </div>
             <div class="ac-badges"><span>0→1 搭建</span><span>二期迭代</span><span>工单联动</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">03</span><h4>外联双人信息核实</h4></div>
             <div class="ac-result">将外联作业由单人改造为全流程双人协同，满足合规管控要求。</div>
             <div class="ac-lines">
@@ -451,7 +461,7 @@
             </div>
             <div class="ac-badges"><span>合规改造</span><span>流程重构</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">04</span><h4>外呼 &amp; 短信频次管控</h4></div>
             <div class="ac-result">将触达合规从人工管控转为系统约束，守住合规底线。</div>
             <div class="ac-lines">
@@ -461,7 +471,7 @@
             </div>
             <div class="ac-badges"><span>规则可配置</span><span>10 分钟级巡检</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">05</span><h4>逾期订单跟进记录整合</h4></div>
             <div class="ac-result">按订单维度聚合 6 个月全渠道沟通记录，保障客户跟进信息连贯。</div>
             <div class="ac-lines">
@@ -471,7 +481,7 @@
             </div>
             <div class="ac-badges"><span>数据整合</span><span>6 个月跨度</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="amc">
             <div class="ac-top"><span class="ac-num">06</span><h4>资管系统—工作手机通讯集成</h4></div>
             <div class="ac-result">资管 PC 端直连工作手机拨号与短信，打通作业链路。</div>
             <div class="ac-lines">
@@ -482,9 +492,9 @@
             <div class="ac-badges"><span>系统集成</span><span>效率提升</span></div>
           </div>
           </div>
-          <div class="achieve-group-title"><span class="ag-badge b">线索平台</span><span class="ag-note">助贷获客 · 线索分发 · 分层运营</span></div>
+          <div class="achieve-group-title" data-group="lead"><span class="ag-badge b">线索平台</span><span class="ag-note">助贷获客 · 线索分发 · 分层运营</span></div>
           <div class="achieve-grid">
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="lead">
             <div class="ac-top"><span class="ac-num">07</span><h4>新线索方接入（5 家）</h4></div>
             <div class="ac-result">主导 5 家金融机构线索方对接，以定制 API + H5 双通道承接关键流程闭环。</div>
             <div class="ac-lines">
@@ -494,7 +504,7 @@
             </div>
             <div class="ac-badges"><span>5 家接入</span><span>API + H5</span><span>流程闭环</span></div>
           </div>
-          <div class="achieve-card reveal">
+          <div class="achieve-card reveal" data-cat="lead">
             <div class="ac-top"><span class="ac-num">08</span><h4>拒量线索分级体系搭建</h4></div>
             <div class="ac-result">通过业务数据转化分析线索质量，搭建分级体系，实现差异化处置。</div>
             <div class="ac-lines">
@@ -702,17 +712,25 @@ const revealObs = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-/* 作品筛选 */
+/* 作品 / 成果筛选 */
 const filterBtns = document.querySelectorAll('.filter-btn');
-const workCards = document.querySelectorAll('.work-card');
+const filterCards = document.querySelectorAll('.work-card, .achieve-card');
+const achieveSec = document.querySelector('.achieve-sec');
+const achieveGroups = document.querySelectorAll('.achieve-group-title');
 filterBtns.forEach(btn => btn.addEventListener('click', () => {
   filterBtns.forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   const f = btn.dataset.filter;
-  workCards.forEach(card => {
+  filterCards.forEach(card => {
     const show = f === 'all' || card.dataset.cat === f;
     card.style.display = show ? '' : 'none';
     if (show) { card.classList.remove('in'); requestAnimationFrame(() => card.classList.add('in')); }
+  });
+  const showAchieve = f === 'all' || f === 'amc' || f === 'lead';
+  if (achieveSec) achieveSec.style.display = showAchieve ? '' : 'none';
+  achieveGroups.forEach(g => {
+    const show = f === 'all' || g.dataset.group === f;
+    g.style.display = show ? '' : 'none';
   });
 }));
 
