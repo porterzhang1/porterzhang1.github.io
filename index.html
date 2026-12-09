@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Porter Zhang · 产品经理 | 个人网站</title>
-<meta name="description" content="Porter Zhang（张溥），B 端产品经理，5 年经验，深耕新零售、传统批零、车辆后市场赛道，主导多个从 0 到 1 系统搭建，PMP 持证。">
+<title>张溥 Porter Zhang · B 端高级产品经理 | 个人网站</title>
+<meta name="description" content="张溥（Porter Zhang），B 端高级产品经理，PMP 持证，6 年经验，深耕线索、贷后、车辆后市场等赛道，主导多个 0→1 系统搭建，覆盖资产处置与助贷获客双业务线。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Ctext x='16' y='22' font-size='14' text-anchor='middle' fill='white' font-family='Arial'%3EPZ%3C/text%3E%3C/svg%3E">
 <style>
   /* ============ 基础 ============ */
@@ -129,6 +129,28 @@
   .tl-desc{margin-top:10px;font-size:14.5px;color:var(--ink-2)}
   .tl-desc li{margin-left:18px;margin-bottom:4px}
 
+  /* ============ 核心成果卡 ============ */
+  .achieve-sec{margin-top:26px}
+  .achieve-group-title{display:flex;align-items:center;gap:12px;margin:26px 0 16px;flex-wrap:wrap}
+  .ag-badge{display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;background:var(--accent);padding:5px 16px;border-radius:8px}
+  .ag-badge.b{background:#7c3aed}
+  .ag-note{font-size:13px;color:var(--ink-3)}
+  .achieve-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .achieve-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;position:relative;overflow:hidden;transition:.25s}
+  .achieve-card:hover{box-shadow:0 12px 32px -18px rgba(30,41,59,.22);transform:translateY(-2px);border-color:#cbd5e1}
+  .achieve-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--accent),#7c3aed)}
+  .ac-top{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}
+  .ac-num{flex:none;width:24px;height:24px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+  .ac-top h4{font-size:16px;font-weight:600;line-height:1.4}
+  .ac-result{font-size:13.5px;color:var(--ink);font-weight:600;background:linear-gradient(90deg,#eff6ff,#faf5ff);border-radius:8px;padding:9px 12px;margin-bottom:12px;line-height:1.6}
+  .ac-lines{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+  .ac-line{display:flex;gap:8px;font-size:13px;color:var(--ink-2)}
+  .ac-line .k{flex:none;font-weight:700;color:var(--ink-3);font-size:12px;width:28px;padding-top:1px}
+  .ac-line b{color:var(--ink);font-weight:600}
+  .ac-badges{display:flex;flex-wrap:wrap;gap:6px}
+  .ac-badges span{font-size:11.5px;color:var(--accent);background:var(--accent-soft);border:1px solid #dbeafe;padding:2px 9px;border-radius:5px;font-weight:600}
+  @media (max-width:960px){.achieve-grid{grid-template-columns:1fr}}
+
   /* ============ 博客 ============ */
   #blog{background:var(--bg-soft);border-top:1px solid var(--line)}
   .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -220,24 +242,24 @@
   <div class="container hero-inner">
     <div>
       <div class="hero-kicker">你好，我是 ——</div>
-      <h1>Porter Zhang<span class="grad"> · 产品经理</span></h1>
-      <p class="hero-sub">5 年 B 端产品经验，深耕新零售、传统批零与车辆后市场赛道。擅长从 0 到 1 搭建业务系统，习惯把复杂留给自己，把简单交给用户。</p>
+      <h1>张溥 Porter Zhang<span class="grad"> · B 端高级产品经理</span></h1>
+      <p class="hero-sub">6 年 B 端产品经验，深耕线索、贷后、新零售、传统批零与车辆后市场赛道。现任头部汽车金融平台高级产品经理，主导资管核心系统与线索平台双业务线，擅长从 0 到 1 搭建系统与合规落地。</p>
       <div class="hero-actions">
-        <a href="#works" class="btn btn-primary">
+        <a href="#experience" class="btn btn-primary">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-          查看作品
+          查看项目成果
         </a>
         <a href="#contact" class="btn btn-ghost">与我联系</a>
       </div>
       <div class="hero-tags">
-        <span class="tag">B 端产品</span><span class="tag">从 0 到 1</span><span class="tag">需求洞察</span><span class="tag">数据分析</span><span class="tag">项目管理</span>
+        <span class="tag">B 端产品</span><span class="tag">资产处置</span><span class="tag">助贷获客</span><span class="tag">合规管控</span><span class="tag">从 0 到 1</span>
       </div>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b>5<em>年</em></b><span>产品经验</span></div>
-      <div class="stat"><b>4<em>+</em></b><span>从 0 到 1 系统</span></div>
-      <div class="stat"><b>1500<em>+</em></b><span>门店覆盖推广</span></div>
-      <div class="stat"><b>25.6<em>%</em></b><span>业务同比增长</span></div>
+      <div class="stat"><b>6<em>年</em></b><span>产品经验</span></div>
+      <div class="stat"><b>76</b><span>交付需求</span></div>
+      <div class="stat"><b>26</b><span>周迭代</span></div>
+      <div class="stat"><b>8<em>项</em></b><span>0→1 核心成果</span></div>
     </div>
   </div>
 </header>
@@ -251,15 +273,15 @@
     </div>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>你好，我是 <strong>Porter Zhang（张溥）</strong>，一名从业 5 年的 B 端产品经理，目前任职于车晓科技，负责车务与 FinGO 两条业务线的产品工作。</p>
+        <p>你好，我是 <strong>张溥（Porter Zhang）</strong>，一名从业 6 年的 B 端高级产品经理，现任头部汽车金融平台高级产品经理，负责资管核心系统与线索平台双业务线。</p>
         <p>我的工作围绕 <strong>「理解业务 — 定义流程 — 打磨系统 — 推动落地」</strong> 展开。从深入业务现场梳理作业难点，到输出可执行的解决方案与 PRD，再到跨部门、跨客户、跨国协调推动上线，我习惯对产品的每一个环节负责。</p>
-        <p>我尤其擅长 <strong>B 端复杂业务流程建模</strong>与<strong>从 0 到 1 系统搭建</strong>，曾为宝马、MINI 等品牌主导多套核心业务系统，用 SaaS 化、解耦化的思路让一套系统快速适配多个客户。</p>
+        <p>我尤其擅长 <strong>B 端复杂业务流程建模</strong>与<strong>从 0 到 1 系统搭建</strong>，近年主导资管作业与客诉合规体系、助贷线索对接与分层运营；早期曾为宝马、MINI 等品牌主导多套核心业务系统。</p>
       </div>
       <ul class="about-points reveal">
-        <li><span class="dot"></span>5 年 B 端产品经验，覆盖新零售、传统批零、车辆后市场等赛道</li>
-        <li><span class="dot"></span>主导 4 个从 0 到 1 系统：车务 SaaS、FinGO 海外平台、MINI 直销、DMS 资源池</li>
+        <li><span class="dot"></span>6 年 B 端产品经验，覆盖线索、贷后、新零售、传统批零、车辆后市场等赛道</li>
+        <li><span class="dot"></span>主导资管作业、客诉管理、触达合规、线索对接等 8 项 0→1 核心成果</li>
         <li><span class="dot"></span>具备跨部门、跨客户、跨国项目协调能力，沉淀了一套沟通 SOP</li>
-        <li><span class="dot"></span>精通 SQL 数据分析与原型设计（Axure / 摹客），熟悉 Java、VUE</li>
+        <li><span class="dot"></span>精通 SQL 数据分析与原型设计（Axure / 摹客），具备 AI 应用能力</li>
         <li><span class="dot"></span>PMP 项目管理专业人士认证，结果导向、主人翁意识</li>
       </ul>
     </div>
@@ -340,13 +362,13 @@
       <article class="work-card reveal" data-cat="saas">
         <div class="work-top"><span class="work-cat">B 端 SaaS</span><span class="work-year">2024.11 — 至今</span></div>
         <h3>车务 · 交管业务数字化平台</h3>
-        <p>依托「互联网 +」战略，搭建交通管理业务全流程数字化 SaaS 平台。基于师傅、交科所、电子签、履约四大模块解耦设计，快速对接多客户。</p>
+        <p>依托「互联网 +」战略，搭建交通管理业务全流程数字化 SaaS 平台。基于师傅、交科所、履约、订单四大模块解耦设计，快速对接多客户。</p>
         <div class="work-metrics">
           <div class="m"><b>7 家</b>客户成功对接</div>
           <div class="m"><b>5 家</b>标准化产品推广</div>
           <div class="m"><b>+25.6%</b>业务同比增长</div>
         </div>
-        <div class="work-tags"><span>SaaS</span><span>电子签</span><span>订单追踪</span><span>自动审核</span></div>
+        <div class="work-tags"><span>SaaS</span><span>合规留痕</span><span>订单追踪</span><span>自动审核</span></div>
       </article>
 
       <article class="work-card reveal" data-cat="overseas">
@@ -407,22 +429,109 @@
     <div class="section-head reveal">
       <span class="section-tag">Experience</span>
       <h2 class="section-title">工作经历</h2>
+      <p class="section-desc">按时间倒序呈现完整履历，并在现任岗位下展开资管与线索双业务线的核心项目成果。</p>
     </div>
     <div class="timeline">
       <div class="tl-item reveal">
-        <div class="tl-head"><h3>B 端产品经理 · <span class="co">车晓科技</span></h3><span class="tl-date">2024.11 — 至今</span></div>
+        <div class="tl-head"><h3>B 端高级产品经理 · <span class="co">头部汽车金融平台</span></h3><span class="tl-date">2026.03 — 至今</span></div>
+        <div class="tl-role">负责资管核心系统与线索平台双业务线，主导资产处置与助贷获客全链路产品建设</div>
+
+        <div class="achieve-sec">
+          <div class="achieve-group-title"><span class="ag-badge">资管核心系统</span><span class="ag-note">资产处置 · 催收作业 · 合规管控</span></div>
+          <div class="achieve-grid">
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">01</span><h4>家访补约流程从 0→1 搭建</h4></div>
+            <div class="ac-result">跨 3 个迭代打磨，串起「新增面谈地址—凭证审核—审批时效—费用结算」闭环，实现合规留痕与结算统一。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>已派家访单遇客户临时变更约见地址，无标准化线上流程。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>新增面谈地址与凭证附件审核；审批时效管控（3 天未审批自动拒绝）；审批入口前置列表页；配套绩效方案（&lt;1km 重复地址 80 元/地址）。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>保障家访按时触达；费效测算 <b>重复地址率 3.9%，月增约 3.2 万</b>。</span></div>
+            </div>
+            <div class="ac-badges"><span>0→1 搭建</span><span>3 个迭代</span><span>审批闭环</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">02</span><h4>客诉管理模块从 0→1 搭建</h4></div>
+            <div class="ac-result">0→1 搭建并完成二期，实现客诉订单全生命周期闭环管理。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>围绕客诉专员、客诉经理两大核心角色，客诉处理缺乏系统化承载。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>搭建录入、编辑、订单关联、分配、删除全流程；二期增身份证/车架号模糊检索、跟进记录治理、最新跟进时间排序、报表扩充；订单详情联动消保工单强提示。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>抑制高频催收激化矛盾，<b>从系统侧降低客诉风险</b>。</span></div>
+            </div>
+            <div class="ac-badges"><span>0→1 搭建</span><span>二期迭代</span><span>工单联动</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">03</span><h4>外联双人信息核实</h4></div>
+            <div class="ac-result">将外联作业由单人改造为全流程双人协同，满足合规管控要求。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>合规管控要求外联作业模式由单人调整为双人协同。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>订单从发起、执行、跟进至归档全环节均需两名外联人员协同；二期补充报表「跟进人」字段与导出。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>形成全流程双人协同作业机制，<b>作业过程可追溯</b>。</span></div>
+            </div>
+            <div class="ac-badges"><span>合规改造</span><span>流程重构</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">04</span><h4>外呼 &amp; 短信频次管控</h4></div>
+            <div class="ac-result">将触达合规从人工管控转为系统约束，守住合规底线。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>各渠道触达口径不一，重复触达与无效外呼带来投诉及监管风险。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>统一全渠道触达频次、合并计数，坐席实时查看剩余额度；频次规则可配置化并迭代二期；配套 MQ 消费监控（8:30–20:00 每 10 分钟巡检）。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span><b>减少重复触达与无效外呼</b>，降低投诉及监管风险。</span></div>
+            </div>
+            <div class="ac-badges"><span>规则可配置</span><span>10 分钟级巡检</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">05</span><h4>逾期订单跟进记录整合</h4></div>
+            <div class="ac-result">按订单维度聚合 6 个月全渠道沟通记录，保障客户跟进信息连贯。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>客户跟进信息分散，难以掌握动态，存在客诉隐患。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>一期 + 二期将微信、短信、电联、座机通话按订单维度做 6 个月沟通记录聚合。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>坐席快速掌握客户动态，<b>降低客诉风险</b>。</span></div>
+            </div>
+            <div class="ac-badges"><span>数据整合</span><span>6 个月跨度</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">06</span><h4>资管系统—工作手机通讯集成</h4></div>
+            <div class="ac-result">资管 PC 端直连工作手机拨号与短信，打通作业链路。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>坐席需在系统与工作手机间反复切换，操作链路长。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>通过资管 PC 端直接调用工作手机的拨打电话与短信功能。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>简化操作链路、减少系统切换，<b>提升坐席作业效率</b>。</span></div>
+            </div>
+            <div class="ac-badges"><span>系统集成</span><span>效率提升</span></div>
+          </div>
+          </div>
+          <div class="achieve-group-title"><span class="ag-badge b">线索平台</span><span class="ag-note">助贷获客 · 线索分发 · 分层运营</span></div>
+          <div class="achieve-grid">
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">07</span><h4>新线索方接入（5 家）</h4></div>
+            <div class="ac-result">主导 5 家金融机构线索方对接，以定制 API + H5 双通道承接关键流程闭环。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>多类金融机构线索方助贷获客链路，对接方接口标准各异。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>承接头部互联网银行、消费金融公司、头部汽车金融平台等 5 家线索方；抽象定制化 API + H5 双通道，对接留资、前置预审、线上车评；线索状态回推营销后台。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span><b>5 家线索方完成联调上线</b>，实现从留资到车评的流程闭环与状态回流。</span></div>
+            </div>
+            <div class="ac-badges"><span>5 家接入</span><span>API + H5</span><span>流程闭环</span></div>
+          </div>
+          <div class="achieve-card reveal">
+            <div class="ac-top"><span class="ac-num">08</span><h4>拒量线索分级体系搭建</h4></div>
+            <div class="ac-result">通过业务数据转化分析线索质量，搭建分级体系，实现差异化处置。</div>
+            <div class="ac-lines">
+          <div class="ac-line"><span class="k">背景</span><span>拒量线索质量参差，缺乏分层运营手段。</span></div>
+          <div class="ac-line"><span class="k">动作</span><span>搭建 A1a/A1b/a1a/a1b 码值区间映射与线索等级枚举；支持合作方管理员账号下载。</span></div>
+          <div class="ac-line"><span class="k">价值</span><span>按等级差异化处置，<b>坐席端与管理员端口径拉齐</b>，提升线索利用效率。</span></div>
+            </div>
+            <div class="ac-badges"><span>分级体系</span><span>口径统一</span></div>
+          </div>
+          </div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-head"><h3>B 端产品经理 · <span class="co">车晓科技</span></h3><span class="tl-date">2024.10 — 2026.02</span></div>
         <div class="tl-role">负责车务与 FinGO 两条业务线</div>
         <ul class="tl-desc">
           <li>主导车务 SaaS 平台，对接 7 家客户并完成 5 家解抵押标准化推广，业务同比增长 25.6%</li>
           <li>主导 FinGO 海外数据管理系统，70+ 功能页面、7 大角色，51 个工作日成功上线</li>
           <li>沉淀跨国沟通 SOP，搭建需求池并统一排期，快速响应客户与业务诉求</li>
-        </ul>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-head"><h3>数据产品 · <span class="co">广东积分圈</span></h3><span class="tl-date">2024.10</span></div>
-        <div class="tl-role">负责数据产品相关工作</div>
-        <ul class="tl-desc">
-          <li>参与数据产品的规划与落地，衔接业务与数据能力</li>
         </ul>
       </div>
       <div class="tl-item reveal">
