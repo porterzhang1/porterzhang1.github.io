@@ -105,19 +105,7 @@
   .filter-btn{border:1px solid var(--line);background:#fff;padding:8px 18px;border-radius:999px;font-size:14px;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit}
   .filter-btn:hover{border-color:var(--accent);color:var(--accent)}
   .filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
-  .works-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-  .work-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:.25s;display:flex;flex-direction:column;gap:14px}
-  .work-card:hover{box-shadow:0 14px 40px -18px rgba(30,41,59,.22);transform:translateY(-3px);border-color:#cbd5e1}
-  .work-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-  .work-cat{font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 12px;border-radius:999px;white-space:nowrap}
-  .work-year{font-size:13px;color:var(--ink-3)}
-  .work-card h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
-  .work-card p{font-size:14.5px;color:var(--ink-2);flex:1}
-  .work-metrics{display:flex;gap:18px;flex-wrap:wrap}
-  .work-metrics .m{font-size:13px;color:var(--ink-3)}
-  .work-metrics .m b{display:block;font-size:17px;color:var(--ink);font-weight:700}
-  .work-tags{display:flex;flex-wrap:wrap;gap:8px}
-  .work-tags span{font-size:12.5px;color:var(--ink-2);border:1px solid var(--line);padding:2px 10px;border-radius:6px;background:var(--bg-soft)}
+  .works-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 
   /* ============ 经历 ============ */
   .timeline{position:relative;padding-left:32px}
@@ -140,7 +128,6 @@
   .achieve-card:hover{box-shadow:0 12px 32px -18px rgba(30,41,59,.22);transform:translateY(-2px);border-color:#cbd5e1}
   .achieve-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--accent),#7c3aed)}
   .ac-top{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}
-  .ac-num{flex:none;width:24px;height:24px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
   .ac-top h4{font-size:16px;font-weight:600;line-height:1.4}
   .ac-result{font-size:13.5px;color:var(--ink);font-weight:600;background:linear-gradient(90deg,#eff6ff,#faf5ff);border-radius:8px;padding:9px 12px;margin-bottom:12px;line-height:1.6}
   .ac-lines{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
@@ -363,7 +350,7 @@
         <div class="achieve-sec">
           <div class="achieve-grid">
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">01</span><h4>家访补约流程从 0→1 搭建</h4></div>
+            <div class="ac-top"><h4>家访补约流程从 0→1 搭建</h4></div>
             <div class="ac-result">跨 3 个迭代打磨，串起「新增面谈地址—凭证审核—审批时效—费用结算」闭环，实现合规留痕与结算统一。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>已派家访单遇客户临时变更约见地址，无标准化线上流程。</span></div>
@@ -373,7 +360,7 @@
             <div class="ac-badges"><span>0→1 搭建</span><span>3 个迭代</span><span>审批闭环</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">02</span><h4>客诉管理模块从 0→1 搭建</h4></div>
+            <div class="ac-top"><h4>客诉管理模块从 0→1 搭建</h4></div>
             <div class="ac-result">0→1 搭建并完成二期，实现客诉订单全生命周期闭环管理。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>围绕客诉专员、客诉经理两大核心角色，客诉处理缺乏系统化承载。</span></div>
@@ -383,7 +370,7 @@
             <div class="ac-badges"><span>0→1 搭建</span><span>二期迭代</span><span>工单联动</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">03</span><h4>外联双人信息核实</h4></div>
+            <div class="ac-top"><h4>外联双人信息核实</h4></div>
             <div class="ac-result">将外联作业由单人改造为全流程双人协同，满足合规管控要求。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>合规管控要求外联作业模式由单人调整为双人协同。</span></div>
@@ -393,7 +380,7 @@
             <div class="ac-badges"><span>合规改造</span><span>流程重构</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">04</span><h4>外呼 &amp; 短信频次管控</h4></div>
+            <div class="ac-top"><h4>外呼 &amp; 短信频次管控</h4></div>
             <div class="ac-result">将触达合规从人工管控转为系统约束，守住合规底线。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>各渠道触达口径不一，重复触达与无效外呼带来投诉及监管风险。</span></div>
@@ -403,7 +390,7 @@
             <div class="ac-badges"><span>规则可配置</span><span>10 分钟级巡检</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">05</span><h4>逾期订单跟进记录整合</h4></div>
+            <div class="ac-top"><h4>逾期订单跟进记录整合</h4></div>
             <div class="ac-result">按订单维度聚合 6 个月全渠道沟通记录，保障客户跟进信息连贯。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>客户跟进信息分散，难以掌握动态，存在客诉隐患。</span></div>
@@ -413,7 +400,7 @@
             <div class="ac-badges"><span>数据整合</span><span>6 个月跨度</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="amc">
-            <div class="ac-top"><span class="ac-num">06</span><h4>资管系统—工作手机通讯集成</h4></div>
+            <div class="ac-top"><h4>资管系统—工作手机通讯集成</h4></div>
             <div class="ac-result">资管 PC 端直连工作手机拨号与短信，打通作业链路。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>坐席需在系统与工作手机间反复切换，操作链路长。</span></div>
@@ -423,7 +410,7 @@
             <div class="ac-badges"><span>系统集成</span><span>效率提升</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="lead">
-            <div class="ac-top"><span class="ac-num">07</span><h4>新线索方接入（5 家）</h4></div>
+            <div class="ac-top"><h4>新线索方接入（5 家）</h4></div>
             <div class="ac-result">主导 5 家金融机构线索方对接，以定制 API + H5 双通道承接关键流程闭环。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>多类金融机构线索方助贷获客链路，对接方接口标准各异。</span></div>
@@ -433,7 +420,7 @@
             <div class="ac-badges"><span>5 家接入</span><span>API + H5</span><span>流程闭环</span></div>
           </div>
           <div class="achieve-card reveal" data-cat="lead">
-            <div class="ac-top"><span class="ac-num">08</span><h4>拒量线索分级体系搭建</h4></div>
+            <div class="ac-top"><h4>拒量线索分级体系搭建</h4></div>
             <div class="ac-result">通过业务数据转化分析线索质量，搭建分级体系，实现差异化处置。</div>
             <div class="ac-lines">
           <div class="ac-line"><span class="k">背景</span><span>拒量线索质量参差，缺乏分层运营手段。</span></div>
@@ -445,67 +432,51 @@
           </div>
         </div>
     <div class="works-grid" id="worksGrid">
-
-      <article class="work-card reveal" data-cat="saas">
-        <div class="work-top"><span class="work-cat">B 端 SaaS</span><span class="work-year">2024.11 — 至今</span></div>
-        <h3>车务 · 交管业务数字化平台</h3>
-        <p>依托「互联网 +」战略，搭建交通管理业务全流程数字化 SaaS 平台。基于师傅、交科所、履约、订单四大模块解耦设计，快速对接多客户。</p>
-        <div class="work-metrics">
-          <div class="m"><b>7 家</b>客户成功对接</div>
-          <div class="m"><b>5 家</b>标准化产品推广</div>
-          <div class="m"><b>+25.6%</b>业务同比增长</div>
+      <article class="achieve-card reveal" data-cat="saas">
+        <div class="ac-top"><h4>车务 · 交管业务数字化平台</h4></div>
+        <div class="ac-result">依托「互联网 +」战略，搭建交通管理业务全流程数字化 SaaS 平台；基于师傅、交科所、履约、订单四大模块解耦设计，快速对接多客户。</div>
+        <div class="ac-lines">
+          <div class="ac-line"><span class="k">指标</span><span><b>7 家</b>客户成功对接 · <b>5 家</b>标准化产品推广 · <b>+25.6%</b> 业务同比增长</span></div>
+          <div class="ac-line"><span class="k">周期</span><span>2024.11 — 至今</span></div>
         </div>
-        <div class="work-tags"><span>SaaS</span><span>合规留痕</span><span>订单追踪</span><span>自动审核</span></div>
+        <div class="ac-badges"><span>B 端 SaaS</span><span>合规留痕</span><span>订单追踪</span><span>自动审核</span></div>
       </article>
-
-      <article class="work-card reveal" data-cat="overseas">
-        <div class="work-top"><span class="work-cat">出海系统</span><span class="work-year">2024.11 — 至今</span></div>
-        <h3>FinGO · 海外数据管理系统</h3>
-        <p>面向海外业务的统一数据管理平台，实现工单进件、审批、拉新、系统管理全流程线上化。针对海外市场特性定制 H5 MVP，抢占市场先机。</p>
-        <div class="work-metrics">
-          <div class="m"><b>70+</b>功能页面</div>
-          <div class="m"><b>7 大</b>系统角色</div>
-          <div class="m"><b>51 天</b>成功上线</div>
+      <article class="achieve-card reveal" data-cat="overseas">
+        <div class="ac-top"><h4>FinGO · 海外数据管理系统</h4></div>
+        <div class="ac-result">面向海外业务的统一数据管理平台，实现工单进件、审批、拉新、系统管理全流程线上化；针对海外市场特性定制 H5 MVP，抢占市场先机。</div>
+        <div class="ac-lines">
+          <div class="ac-line"><span class="k">指标</span><span><b>70+</b>功能页面 · <b>7 大</b>系统角色 · <b>51 天</b>成功上线</span></div>
+          <div class="ac-line"><span class="k">周期</span><span>2024.11 — 至今</span></div>
         </div>
-        <div class="work-tags"><span>海外市场</span><span>工单流</span><span>H5 MVP</span><span>沟通 SOP</span></div>
+        <div class="ac-badges"><span>出海系统</span><span>工单流</span><span>H5 MVP</span><span>沟通 SOP</span></div>
       </article>
-
-      <article class="work-card reveal" data-cat="saas">
-        <div class="work-top"><span class="work-cat">B 端 SaaS</span><span class="work-year">2022.12 — 2024.08</span></div>
-        <h3>MINI Spotlight · 汽车直销系统</h3>
-        <p>为宝马 / MINI 从 0 到 1 搭建直销模式系统，构建 BTS（工厂产能）、BTO（客户需求）、BTT（模板）三条录单产品线，助企业突破传统批零模式。</p>
-        <div class="work-metrics">
-          <div class="m"><b>3 条</b>录单产品线</div>
-          <div class="m"><b>160+</b>门店试点覆盖</div>
-          <div class="m"><b>MVP → 三期</b>分期交付</div>
+      <article class="achieve-card reveal" data-cat="saas">
+        <div class="ac-top"><h4>MINI Spotlight · 汽车直销系统</h4></div>
+        <div class="ac-result">为宝马 / MINI 从 0 到 1 搭建直销模式系统，构建 BTS（工厂产能）、BTO（客户需求）、BTT（模板）三条录单产品线，助企业突破传统批零模式。</div>
+        <div class="ac-lines">
+          <div class="ac-line"><span class="k">指标</span><span><b>3 条</b>录单产品线 · <b>160+</b>门店试点覆盖 · <b>MVP → 三期</b>分期交付</span></div>
+          <div class="ac-line"><span class="k">周期</span><span>2022.12 — 2024.08</span></div>
         </div>
-        <div class="work-tags"><span>直销模式</span><span>录单体系</span><span>库存 Pool</span><span>排产物流</span></div>
+        <div class="ac-badges"><span>B 端 SaaS</span><span>直销模式</span><span>录单体系</span><span>库存 Pool</span><span>排产物流</span></div>
       </article>
-
-      <article class="work-card reveal" data-cat="saas">
-        <div class="work-top"><span class="work-cat">B 端 SaaS</span><span class="work-year">2021.06 — 2022.12</span></div>
-        <h3>宝马 DMS · 经销商管理系统</h3>
-        <p>负责批售模块，从 0 到 1 搭建共享资源池与 SOWU 提报系统，实现订单追踪、全网资源交易与终端自平衡，并完成订单管理全模块从 1 到 N 迭代。</p>
-        <div class="work-metrics">
-          <div class="m"><b>760+</b>门店全覆盖</div>
-          <div class="m"><b>2 个</b>从 0 到 1 模块</div>
-          <div class="m"><b>自动</b>转车提效</div>
+      <article class="achieve-card reveal" data-cat="saas">
+        <div class="ac-top"><h4>宝马 DMS · 经销商管理系统</h4></div>
+        <div class="ac-result">负责批售模块，从 0 到 1 搭建共享资源池与 SOWU 提报系统，实现订单追踪、全网资源交易与终端自平衡，并完成订单管理全模块从 1 到 N 迭代。</div>
+        <div class="ac-lines">
+          <div class="ac-line"><span class="k">指标</span><span><b>760+</b>门店全覆盖 · <b>2 个</b>从 0 到 1 模块 · <b>自动</b>转车提效</span></div>
+          <div class="ac-line"><span class="k">周期</span><span>2021.06 — 2022.12</span></div>
         </div>
-        <div class="work-tags"><span>批售模块</span><span>共享资源池</span><span>SOWU</span><span>订单管理</span></div>
+        <div class="ac-badges"><span>B 端 SaaS</span><span>批售模块</span><span>共享资源池</span><span>SOWU</span><span>订单管理</span></div>
       </article>
-
-      <article class="work-card reveal" data-cat="data">
-        <div class="work-top"><span class="work-cat">数据产品</span><span class="work-year">2020.12 — 2021.06</span></div>
-        <h3>宝马税控 · 发票数据抽取</h3>
-        <p>打通经销商与用友集团、宝马之间的数据流转，实现零售自动上报、财务实时过账，从源头避免虚假零售，保障数据六性（完整、唯一、及时、有效、准确、一致）。</p>
-        <div class="work-metrics">
-          <div class="m"><b>630+</b>门店全覆盖</div>
-          <div class="m"><b>自动</b>零售上报</div>
-          <div class="m"><b>实时</b>财务过账</div>
+      <article class="achieve-card reveal" data-cat="data">
+        <div class="ac-top"><h4>宝马税控 · 发票数据抽取</h4></div>
+        <div class="ac-result">打通经销商与用友集团、宝马之间的数据流转，实现零售自动上报、财务实时过账，从源头避免虚假零售，保障数据六性（完整、唯一、及时、有效、准确、一致）。</div>
+        <div class="ac-lines">
+          <div class="ac-line"><span class="k">指标</span><span><b>630+</b>门店全覆盖 · <b>自动</b>零售上报 · <b>实时</b>财务过账</span></div>
+          <div class="ac-line"><span class="k">周期</span><span>2020.12 — 2021.06</span></div>
         </div>
-        <div class="work-tags"><span>发票抽取</span><span>U/C 矩阵</span><span>数据流转</span><span>接口设计</span></div>
+        <div class="ac-badges"><span>数据产品</span><span>发票抽取</span><span>U/C 矩阵</span><span>数据流转</span><span>接口设计</span></div>
       </article>
-
     </div>
 
   </div>
@@ -706,7 +677,7 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
 /* 作品 / 成果筛选 */
 const filterBtns = document.querySelectorAll('.filter-btn');
-const filterCards = document.querySelectorAll('.work-card, .achieve-card');
+const filterCards = document.querySelectorAll('.achieve-card');
 const achieveSec = document.querySelector('.achieve-sec');
 filterBtns.forEach(btn => btn.addEventListener('click', () => {
   filterBtns.forEach(b => b.classList.remove('active'));
