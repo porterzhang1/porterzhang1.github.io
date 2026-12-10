@@ -138,19 +138,6 @@
   .ac-badges span{font-size:11.5px;color:var(--accent);background:var(--accent-soft);border:1px solid #dbeafe;padding:2px 9px;border-radius:5px;font-weight:600}
   @media (max-width:960px){.achieve-grid{grid-template-columns:1fr}}
 
-  /* ============ 博客 ============ */
-  #blog{background:var(--bg-soft);border-top:1px solid var(--line)}
-  .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  .blog-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px;transition:.25s}
-  .blog-card:hover{box-shadow:0 12px 32px -16px rgba(30,41,59,.2);transform:translateY(-3px)}
-  .blog-meta{display:flex;gap:10px;align-items:center;font-size:12.5px;color:var(--ink-3)}
-  .blog-meta .cat{color:var(--accent);font-weight:600;background:var(--accent-soft);padding:2px 10px;border-radius:99px}
-  .blog-card h3{font-size:16.5px;font-weight:600;line-height:1.5}
-  .blog-card h3 a{color:var(--ink)}
-  .blog-card h3 a:hover{color:var(--accent);text-decoration:none}
-  .blog-card p{font-size:13.5px;color:var(--ink-2);flex:1}
-  .blog-card .more{font-size:13.5px;font-weight:600}
-
   /* ============ 联系 ============ */
   #contact{background:var(--ink);color:#fff}
   #contact .section-tag{color:#93c5fd}
@@ -188,7 +175,7 @@
   /* ============ 响应式 ============ */
   @media (max-width:960px){
     .hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
-    .skills-grid,.blog-grid{grid-template-columns:repeat(2,1fr)}
+    .skills-grid{grid-template-columns:repeat(2,1fr)}
     .works-grid{grid-template-columns:1fr}
     .hero{padding:140px 0 80px}
     .hero h1{font-size:40px}
@@ -200,7 +187,7 @@
     section{padding:72px 0}
   }
   @media (max-width:600px){
-    .skills-grid,.blog-grid{grid-template-columns:1fr}
+    .skills-grid{grid-template-columns:1fr}
     .hero-stats{grid-template-columns:1fr 1fr}
     .section-title{font-size:27px}
   }
@@ -217,7 +204,6 @@
       <li><a href="#skills">能力</a></li>
       <li><a href="#works">作品</a></li>
       <li><a href="#experience">经历</a></li>
-      <li><a href="#blog">博客</a></li>
       <li><a href="#contact" class="nav-cta">联系我</a></li>
     </ul>
     <button class="burger" id="burger" aria-label="菜单"><span></span><span></span><span></span></button>
@@ -532,55 +518,6 @@
   </div>
 </section>
 
-<!-- ==================== 博客 ==================== -->
-<section id="blog">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="section-tag">Blog</span>
-      <h2 class="section-title">最近文章</h2>
-      <p class="section-desc">记录 B 端产品方法论、实战复盘与行业观察，欢迎交流指正。</p>
-    </div>
-    <div class="blog-grid">
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">方法论</span><span>2026.08.12</span><span>· 7 分钟</span></div>
-        <h3><a href="#blog">B 端 SaaS 的「通用性」设计：如何一次搭建、快速对接多个客户</a></h3>
-        <p>车务项目 7 家客户快速对接的背后，是模块解耦 + 共性提取的思路。聊聊我是怎么设计通用系统的。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">实战复盘</span><span>2026.07.30</span><span>· 9 分钟</span></div>
-        <h3><a href="#blog">51 个工作日上线一个海外系统：FinGO 从 0 到 1 复盘</a></h3>
-        <p>从分散的低效流程到统一平台，H5 MVP 先行、需求池统一排期，复盘海外系统快速落地的关键动作。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">行业观察</span><span>2026.07.15</span><span>· 6 分钟</span></div>
-        <h3><a href="#blog">车辆后市场数字化：交管业务线上化的机会与挑战</a></h3>
-        <p>从「互联网 + 交管」看传统服务模式的供需矛盾，以及 SaaS 平台在其中的切入点。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">数据思维</span><span>2026.06.28</span><span>· 8 分钟</span></div>
-        <h3><a href="#blog">用数据监控平台守住系统稳定：一次 DMS 问题数据排查实录</a></h3>
-        <p>当外部系统把错误数据送进来，如何第一时间发现并修正？分享我搭建监控体系的思路。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">实战复盘</span><span>2026.06.10</span><span>· 7 分钟</span></div>
-        <h3><a href="#blog">跨国项目怎么沟通？我沉淀的一套沟通 SOP</a></h3>
-        <p>FinGO 项目踩过的坑告诉我：时差、语言、认知差异都可以被一套明确的沟通机制化解。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-      <article class="blog-card reveal">
-        <div class="blog-meta"><span class="cat">方法论</span><span>2026.05.20</span><span>· 6 分钟</span></div>
-        <h3><a href="#blog">从 0 到 1 拆解系统：MVP、二期、三期的节奏怎么定？</a></h3>
-        <p>方案过大时先拆后做，小步快跑完成交付。分享我对分期交付节奏的判断方法。</p>
-        <a class="more" href="#blog">阅读全文 →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ==================== 联系 ==================== -->
 <section id="contact">
   <div class="container">
@@ -627,7 +564,6 @@
     <div class="footer-links">
       <a href="#top">回到顶部</a>
       <a href="#works">作品</a>
-      <a href="#blog">博客</a>
       <a href="mailto:zhangpua@outlook.com">邮箱</a>
     </div>
   </div>
@@ -652,7 +588,7 @@ navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
 }));
 
 /* ScrollSpy 导航高亮 */
-const spySections = ['about','skills','works','experience','blog','contact'];
+const spySections = ['about','skills','works','experience','contact'];
 const spyLinks = navLinks.querySelectorAll('a');
 const spy = new IntersectionObserver(entries => {
   entries.forEach(e => {
